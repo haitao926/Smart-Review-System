@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.log
+
+# Environments
+.env
+ReviewSystem/.env
+.venv/
+venv/
+
+# Build artifacts
+build/
+dist/
+ReviewSystem/build/
+ReviewSystem/dist/
+
+# Frontend
+node_modules/
+ReviewSystem/frontend/node_modules/
+ReviewSystem/frontend/dist/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Large local archives (not pushed)
+佐证材料*.zip
+华师四附中.zip

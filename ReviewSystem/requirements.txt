@@ -1,0 +1,10 @@
+openai
+flask
+flask-cors
+pandas
+openpyxl
+python-docx
+PyPDF2
+tqdm
+python-dotenv
+pywin32
